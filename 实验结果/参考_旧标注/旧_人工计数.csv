@@ -1,0 +1,7 @@
+﻿image,initial_count,review_count,truth,status,notes,initial_valid_count,review_valid_count,valid_count_delta_review_minus_initial
+11.jpg,21,21,,pending,两人总数相同、点位仍有差异。自动初筛未配对：韩1点、李1点,21,21,0
+120.jpg,49,52,,pending,"李伟东比韩永航多3根。自动初筛未配对：韩2点、李5点。李伟东第30点越界(182,-2)",49,51,2
+134.jpg,35,35,,pending,两人总数相同、点位仍有差异。自动初筛未配对：韩2点、李2点,35,35,0
+145.jpg,99,95,,pending,李伟东比韩永航少4根。自动初筛未配对：韩16点、李12点,99,95,-4
+176.png,92,93,,pending,李伟东比韩永航多1根。自动初筛未配对：韩15点、李16点,92,93,1
+780.jpg,109,111,,pending,李伟东比韩永航多2根。自动初筛未配对：韩20点、李22点,109,111,2

@@ -1,0 +1,7 @@
+﻿mode,method,images,mae,mean_relative_error_pct,exact
+adaptive,A,6,18.167,41.42,1
+adaptive,B,6,24.5,60.69,1
+otsu,A,6,13.167,16.87,0
+otsu,B,6,16.333,18.94,0
+hsv,A,6,7.833,18.55,1
+hsv,B,6,11.167,18.99,1

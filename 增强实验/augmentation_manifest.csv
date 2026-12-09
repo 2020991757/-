@@ -1,0 +1,67 @@
+﻿source,variant,label,parameters,noise_seed,width,height,output,sha256
+11.jpg,gamma_bright,提亮,gamma=0.72,,1712,1271,派生样图/11.jpg/gamma_bright.png,5a3591e47d319f93f7a76ef00b8df0aff1d97a52651ea2c84ace7251edbcf9bf
+11.jpg,gamma_dark,压暗,gamma=1.45,,1712,1271,派生样图/11.jpg/gamma_dark.png,e9936aa922f5ce21b9a1cd6d951e518a24725ec74643db211d47b75695bb1407
+11.jpg,clahe,局部对比度增强,Lab L; clipLimit=2.0; tileGrid=8x8,,1712,1271,派生样图/11.jpg/clahe.png,0647e89d64b3fe42519a88a11879645efb0883c53b4000ff8f0dd291b9629aff
+11.jpg,low_contrast,降低对比度,y=0.65*x+44.8,,1712,1271,派生样图/11.jpg/low_contrast.png,ef3c83a1db5a69bd02729426d45f6bb6e345cb96f73296ccbca5fe65f0565a6a
+11.jpg,gaussian_blur,高斯模糊,kernel=9x9; sigma=2.2,,1712,1271,派生样图/11.jpg/gaussian_blur.png,547639ff7ddf3df9754b225b90437765c07230a6d8831eca068eab25f76f6f68
+11.jpg,gaussian_noise,高斯噪声,sigma=9; mean=0; shared across BGR channels,2099824313,1712,1271,派生样图/11.jpg/gaussian_noise.png,31681b57bbdb5c5e37a5c651e299ea60c36bf29654656c3e15054de3477b782c
+11.jpg,flip_horizontal,水平翻转,flipCode=1,,1712,1271,派生样图/11.jpg/flip_horizontal.png,ced34f7a2d048220baad753a0af6852d062383c47a95cea8cf28b077f3081a69
+11.jpg,rotate_180,旋转180度,rotateCode=ROTATE_180,,1712,1271,派生样图/11.jpg/rotate_180.png,5d860194a5f897712196b59feaeb4e170893a4c900dee7315140be956b73aa67
+11.jpg,downscale_50,降低分辨率,resize 0.5x; INTER_AREA,,856,636,派生样图/11.jpg/downscale_50.png,76f4d0a7e520e5f6151bf8b94dd1b41313dbe7a31cb5e82449f6d2daca913e96
+11.jpg,jpeg_q20,JPEG压缩,quality=20,,1712,1271,派生样图/11.jpg/jpeg_q20.png,9ec2e83bb3bf398651721444064d0a50ee40d14da601f54f165cc9fb08b255e4
+11.jpg,rotate_90,顺时针旋转90度,rotateCode=ROTATE_90_CLOCKWISE,,1271,1712,派生样图/11.jpg/rotate_90.png,4d9945c1b117437d40a8c6c234876884700d3b5b5172f3a2fc649898a40bf211
+120.jpg,gamma_bright,提亮,gamma=0.72,,926,790,派生样图/120.jpg/gamma_bright.png,3fb45a6a660c66438105c2e17bee0afa7eedf1583c15370eaafb52bbd03dcd1d
+120.jpg,gamma_dark,压暗,gamma=1.45,,926,790,派生样图/120.jpg/gamma_dark.png,5ff188ec18b6fb9979c382a9a76fa91409653600cbf9b27516a27b12d7d0793d
+120.jpg,clahe,局部对比度增强,Lab L; clipLimit=2.0; tileGrid=8x8,,926,790,派生样图/120.jpg/clahe.png,708ab8ef06b3d5b7e4167ca41dd2810e2ef18debabe68f2f632c1c8f00d81f1d
+120.jpg,low_contrast,降低对比度,y=0.65*x+44.8,,926,790,派生样图/120.jpg/low_contrast.png,c2082aa00887f69c567221cb5f64f92281ee3fb93a5d02821d6b47ba0f716631
+120.jpg,gaussian_blur,高斯模糊,kernel=9x9; sigma=2.2,,926,790,派生样图/120.jpg/gaussian_blur.png,ce3298543ebb84f7d66c654c64a2066daaec0cdcfa3ae0ed9dbd93786833f929
+120.jpg,gaussian_noise,高斯噪声,sigma=9; mean=0; shared across BGR channels,1965694663,926,790,派生样图/120.jpg/gaussian_noise.png,12866ae4bcaea64ac91af349b825e950f65ebdc537a87367063cd894c6bfb707
+120.jpg,flip_horizontal,水平翻转,flipCode=1,,926,790,派生样图/120.jpg/flip_horizontal.png,5fd0298392157cdbb1be956a2c512614e7923214a9a768c000f3b3f5923bba1c
+120.jpg,rotate_180,旋转180度,rotateCode=ROTATE_180,,926,790,派生样图/120.jpg/rotate_180.png,4754f3dd6cb7566543289271d551b205b39342f549fd291a43583287954580e8
+120.jpg,downscale_50,降低分辨率,resize 0.5x; INTER_AREA,,463,395,派生样图/120.jpg/downscale_50.png,ca47a58337c6fe5ec31f3be64f3265bb9fa976dfbf713739c2ab4db676c4542e
+120.jpg,jpeg_q20,JPEG压缩,quality=20,,926,790,派生样图/120.jpg/jpeg_q20.png,4da0712b5e9e39d0c104d36efcd1d68de9ac6ffa43071cc7aef78fd743f337eb
+120.jpg,rotate_90,顺时针旋转90度,rotateCode=ROTATE_90_CLOCKWISE,,790,926,派生样图/120.jpg/rotate_90.png,11c91b690cb9e87e3006dd8f8032af824a1922cb361c50be61e218de46261e01
+134.jpg,gamma_bright,提亮,gamma=0.72,,1467,1095,派生样图/134.jpg/gamma_bright.png,4569fb3daf7838bf53b19f26db36a2996a992f43894b60b3b359d21ca9e4d492
+134.jpg,gamma_dark,压暗,gamma=1.45,,1467,1095,派生样图/134.jpg/gamma_dark.png,8df687b1540246694d0bb22d153290d2f1051eb2d7f7f12e1ac84f9252ff73a1
+134.jpg,clahe,局部对比度增强,Lab L; clipLimit=2.0; tileGrid=8x8,,1467,1095,派生样图/134.jpg/clahe.png,5ae7e0fe4118467c7a694d26cb44b665b3d5a58e9af3fb3e5ab481e4912b8c29
+134.jpg,low_contrast,降低对比度,y=0.65*x+44.8,,1467,1095,派生样图/134.jpg/low_contrast.png,d6d6e41740a847345543d4c516af8be45b1b02250c23a6deab9331aa0842e60a
+134.jpg,gaussian_blur,高斯模糊,kernel=9x9; sigma=2.2,,1467,1095,派生样图/134.jpg/gaussian_blur.png,f71f65fd5014a2a4ffec8c496b08d7f389c094b668ee9667c75e9cad219783b3
+134.jpg,gaussian_noise,高斯噪声,sigma=9; mean=0; shared across BGR channels,4265252696,1467,1095,派生样图/134.jpg/gaussian_noise.png,adc1df442789d9c3263218c1f063f6a419ab5c964e511d5466d6662f371fa5f8
+134.jpg,flip_horizontal,水平翻转,flipCode=1,,1467,1095,派生样图/134.jpg/flip_horizontal.png,cff09c247f9b7fbf7449c68a274a3a92a863c145822c467c5b0285e933777a75
+134.jpg,rotate_180,旋转180度,rotateCode=ROTATE_180,,1467,1095,派生样图/134.jpg/rotate_180.png,f3c95bcdf5462380c2ae53d0ddab6514a2ef38d31ca57f618e3ffd8798c96e81
+134.jpg,downscale_50,降低分辨率,resize 0.5x; INTER_AREA,,734,548,派生样图/134.jpg/downscale_50.png,ce8b5d3130eb346e12340099bf738c633392ab2deffcf5f17be3284dc02fad00
+134.jpg,jpeg_q20,JPEG压缩,quality=20,,1467,1095,派生样图/134.jpg/jpeg_q20.png,0f364f0979a1ef550f4c563fca8ba299e82350f2cedd597eeddfbe4f03e99c02
+134.jpg,rotate_90,顺时针旋转90度,rotateCode=ROTATE_90_CLOCKWISE,,1095,1467,派生样图/134.jpg/rotate_90.png,1d79654849dcdbe14daf5b2e7d634d345525d2ec13c4eaa642a91f452821cb08
+145.jpg,gamma_bright,提亮,gamma=0.72,,912,472,派生样图/145.jpg/gamma_bright.png,f78b56fcc29f4ac323e74dfb1b62c74fad7af55c93d1e0bf1159f61bd711e09f
+145.jpg,gamma_dark,压暗,gamma=1.45,,912,472,派生样图/145.jpg/gamma_dark.png,02d15c9dbff589f52fc09b8a833d640f5846145c039637385ce6b03f139188b9
+145.jpg,clahe,局部对比度增强,Lab L; clipLimit=2.0; tileGrid=8x8,,912,472,派生样图/145.jpg/clahe.png,2b9ae9cec10ac13a80977b78d0fb5b5b2fea69fc5b6c006b3442252e670111e3
+145.jpg,low_contrast,降低对比度,y=0.65*x+44.8,,912,472,派生样图/145.jpg/low_contrast.png,a0002d59810989f4f83414a007ed9a348a09401985e1f450b8e949be6e06d3cf
+145.jpg,gaussian_blur,高斯模糊,kernel=9x9; sigma=2.2,,912,472,派生样图/145.jpg/gaussian_blur.png,a1eb3ea8f7fc227b746d697489e11a0f4646390548cd48f08ed7b40713c7cab5
+145.jpg,gaussian_noise,高斯噪声,sigma=9; mean=0; shared across BGR channels,667586398,912,472,派生样图/145.jpg/gaussian_noise.png,81c9c2e6fa76f3d236a8b2a2118d371cc45a66d1ff2e21d3528efb80e7412ee9
+145.jpg,flip_horizontal,水平翻转,flipCode=1,,912,472,派生样图/145.jpg/flip_horizontal.png,e452566193ad09ecbc5e15619ad65a77cc2fdbb95975092a18ba856a1f217d80
+145.jpg,rotate_180,旋转180度,rotateCode=ROTATE_180,,912,472,派生样图/145.jpg/rotate_180.png,3c16b73f6d319846ce624d9a53fa4dc1ed488b4bb8e7ac07fb5d82f35bf30a06
+145.jpg,downscale_50,降低分辨率,resize 0.5x; INTER_AREA,,456,236,派生样图/145.jpg/downscale_50.png,ce812ddb6a3d8a00872e0baa7d4dd4247d95308f65711b711a2aed7b8601dbcb
+145.jpg,jpeg_q20,JPEG压缩,quality=20,,912,472,派生样图/145.jpg/jpeg_q20.png,3f1507d4b3e48d01113b71ce937198f7f528789c87d7d4074a18f1e458136de3
+145.jpg,rotate_90,顺时针旋转90度,rotateCode=ROTATE_90_CLOCKWISE,,472,912,派生样图/145.jpg/rotate_90.png,fdc37d1b0c1452b34dbdd2db34f4703803dcdb9700656ed7babefca0136e726d
+176.png,gamma_bright,提亮,gamma=0.72,,596,534,派生样图/176.png/gamma_bright.png,517ed36aab7bfb9820e742dd901f950cf368c7f5e4e5b3d315fbd9b086163233
+176.png,gamma_dark,压暗,gamma=1.45,,596,534,派生样图/176.png/gamma_dark.png,ea90d95da5fb80753be94a03e94b64b04e79f6070b51ac4a48a675f18c2b9fef
+176.png,clahe,局部对比度增强,Lab L; clipLimit=2.0; tileGrid=8x8,,596,534,派生样图/176.png/clahe.png,ec9de7615dfda5bbf8521b4bcadf401a3a4631995e1f5a1e41762fee447b7235
+176.png,low_contrast,降低对比度,y=0.65*x+44.8,,596,534,派生样图/176.png/low_contrast.png,179a4da1bcb18356e821f0851031066d6a95a3383bb4b4e38bae7f454da8264b
+176.png,gaussian_blur,高斯模糊,kernel=9x9; sigma=2.2,,596,534,派生样图/176.png/gaussian_blur.png,3743cc936cd6c3a407067f58fface817bf66246d3bb1af36be7a7a81265f50b1
+176.png,gaussian_noise,高斯噪声,sigma=9; mean=0; shared across BGR channels,1117584776,596,534,派生样图/176.png/gaussian_noise.png,231c32528d0dc67c1c6aab9586c29ed63c34ac1a627e3eb1fc5b028fba5a0f93
+176.png,flip_horizontal,水平翻转,flipCode=1,,596,534,派生样图/176.png/flip_horizontal.png,ab544d9ef69ad2fd84860f5608d408dc205e0c5d774a85964861d48f2abb7da3
+176.png,rotate_180,旋转180度,rotateCode=ROTATE_180,,596,534,派生样图/176.png/rotate_180.png,ed2623191284f39968ad788b7498a9ae3066f37e31926dd43fa27b2f67cdfa67
+176.png,downscale_50,降低分辨率,resize 0.5x; INTER_AREA,,298,267,派生样图/176.png/downscale_50.png,c5256f549d6ad9d1b43381555343a434c9c2cf0bb7f772ddb7c6bd784807e3e7
+176.png,jpeg_q20,JPEG压缩,quality=20,,596,534,派生样图/176.png/jpeg_q20.png,9cb8549157732e7988259efe0d145b873904eed85ad67e325da36ee227a75636
+176.png,rotate_90,顺时针旋转90度,rotateCode=ROTATE_90_CLOCKWISE,,534,596,派生样图/176.png/rotate_90.png,cebc17b9a7cd0d525ab217f322e9cff0b2fedee391ef636cbc00cfd5f6e47326
+780.jpg,gamma_bright,提亮,gamma=0.72,,780,506,派生样图/780.jpg/gamma_bright.png,93ff39a51028299347b0ce64a9ca6ec7b54461a9632445d1615ab5b42bff3a27
+780.jpg,gamma_dark,压暗,gamma=1.45,,780,506,派生样图/780.jpg/gamma_dark.png,385c981470569034540508816253243b08cfb1586778514ad21d709f45c0ed39
+780.jpg,clahe,局部对比度增强,Lab L; clipLimit=2.0; tileGrid=8x8,,780,506,派生样图/780.jpg/clahe.png,942abd13b2a53092a4bd70682a6a65edb47aaf312903f30175452519a7011e83
+780.jpg,low_contrast,降低对比度,y=0.65*x+44.8,,780,506,派生样图/780.jpg/low_contrast.png,319ff03dfd323efceae840e6bde534484449d46421354e199d9fe16616b28760
+780.jpg,gaussian_blur,高斯模糊,kernel=9x9; sigma=2.2,,780,506,派生样图/780.jpg/gaussian_blur.png,db4fce2d60643f242f33424f4d52ae1e847ac685d4140eec42f9e338254b323c
+780.jpg,gaussian_noise,高斯噪声,sigma=9; mean=0; shared across BGR channels,4014266254,780,506,派生样图/780.jpg/gaussian_noise.png,34be0e81fc986cf16b854bc544f0bdaad44ad304962efa1a18e23db26ab2db5d
+780.jpg,flip_horizontal,水平翻转,flipCode=1,,780,506,派生样图/780.jpg/flip_horizontal.png,2cd16a821140c0b7dab0d982b391956664be2880a099b02a5ba2d66a92e1e9fe
+780.jpg,rotate_180,旋转180度,rotateCode=ROTATE_180,,780,506,派生样图/780.jpg/rotate_180.png,e6b340a96a3a508236ce6e36c026fb637ff23c70d0c910303cf4778c60a2950f
+780.jpg,downscale_50,降低分辨率,resize 0.5x; INTER_AREA,,390,253,派生样图/780.jpg/downscale_50.png,fa388b7ae17600d031f4f62a6780cad271b0a99fcb57111c9a352067f6ecdcec
+780.jpg,jpeg_q20,JPEG压缩,quality=20,,780,506,派生样图/780.jpg/jpeg_q20.png,3a0ece8090cc01ca0a993aacfb147874810c34c41fbf00edca2d59902ce2f2c9
+780.jpg,rotate_90,顺时针旋转90度,rotateCode=ROTATE_90_CLOCKWISE,,506,780,派生样图/780.jpg/rotate_90.png,6527052c070a7056bfd8419cc865ccce6506005234d38b8a1ec290ccaa55b758

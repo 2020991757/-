@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>木材端面人工标注</title>
+<style>
+body{margin:1.25rem auto;max-width:1220px;padding:0 1rem;color:#15332b;background:#f6f3ec;font:16px "Microsoft YaHei",sans-serif}
+button,input,select,textarea{font:inherit;padding:.35rem .5rem;margin:.25rem}
+canvas{display:block;max-width:100%;height:auto;cursor:crosshair;outline:1px solid #567}
+textarea{width:min(92%,50rem);height:3rem;display:block} output{font-weight:bold}
+</style>
+<h1>木材端面人工标注</h1>
+<p>在能辨认的独立端面上点一次。侧面和背景排除。截边或遮挡存疑时，把位置及理由记在备注中。</p>
+<label>标注人 <input id="annotator" autocomplete="off"></label>
+<label>图像 <select id="image"></select></label>
+<button id="undo">撤回上一个点</button>
+<button id="download">导出标注 JSON</button>
+<output id="count"></output>
+<canvas id="canvas" aria-label="原始木材样图"></canvas>
+<label>争议位置与说明 <textarea id="notes"></textarea></label>
+<script>
+const files = ["11.jpg","120.jpg","134.jpg","145.jpg","176.png","780.jpg"];
+const el = id => document.getElementById(id);
+const list = el("image"), canvas = el("canvas"), ctx = canvas.getContext("2d");
+const records = Object.fromEntries(files.map(file => [file, {points: [], notes: ""}]));
+const image = new Image();
+let loaded = "";
+for (const file of files) list.add(new Option(file, file));
+function draw() {
+  if (loaded !== list.value) return;
+  ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+  const points = records[loaded].points;
+  const radius = Math.max(5, canvas.width / 145);
+  points.forEach(([x,y], index) => {
+    ctx.beginPath();
+    ctx.arc(x,y,radius,0,Math.PI*2);
+    ctx.fillStyle = "#08251d";
+    ctx.fill();
+    ctx.fillStyle = "#fff";
+    ctx.font = `${radius}px sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(index + 1,x,y);
+  });
+  el("count").textContent = `${points.length} 个端面`;
+}
+function load() {
+  loaded = "";
+  el("notes").value = records[list.value].notes;
+  image.src = "../样图/" + list.value;
+}
+image.onload = () => {
+  loaded = list.value;
+  canvas.width = image.naturalWidth;
+  canvas.height = image.naturalHeight;
+  draw();
+};
+image.onerror = () => el("count").textContent = "无法加载样图";
+list.onchange = load;
+canvas.onclick = event => {
+  if (!loaded) return;
+  const rect = canvas.getBoundingClientRect();
+  const x = Math.round((event.clientX - rect.left) * canvas.width / rect.width);
+  const y = Math.round((event.clientY - rect.top) * canvas.height / rect.height);
+  records[loaded].points.push([x, y]);
+  draw();
+};
+el("notes").oninput = () => records[list.value].notes = el("notes").value;
+el("undo").onclick = () => { records[list.value].points.pop(); draw(); };
+el("download").onclick = () => {
+  const annotator = el("annotator").value.trim();
+  if (!annotator) { el("annotator").focus(); return; }
+  const results = files.map(image => ({image, count: records[image].points.length, ...records[image]}));
+  const url = URL.createObjectURL(new Blob([JSON.stringify({annotator, results}, null, 2)], {type:"application/json"}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "端面标注_" + annotator + ".json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+load();
+</script>
+</html>
